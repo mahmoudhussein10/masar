@@ -40,7 +40,7 @@ export default function Navbar() {
                 alt="مسار" 
                 width={140} 
                 height={50} 
-                className={`object-contain rounded-xl shadow-lg transition-all duration-300 ${isScrolled ? 'w-24 md:w-32' : 'w-28 md:w-36'}`} 
+                className={`object-contain rounded-xl shadow-lg transition-all duration-300 h-auto ${isScrolled ? 'w-24 md:w-32' : 'w-28 md:w-36'}`} 
                 priority
               />
             </Link>

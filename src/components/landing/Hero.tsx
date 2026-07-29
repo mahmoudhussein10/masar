@@ -86,6 +86,7 @@ export default function Hero() {
                  src="/hero.png" 
                  alt="MASAR School Transportation" 
                  fill 
+                 sizes="(max-width: 1024px) 90vw, 45vw"
                  className="object-contain drop-shadow-[0_20px_50px_rgba(0,0,0,0.5)]" 
                  priority 
                />
